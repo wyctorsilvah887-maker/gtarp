@@ -1,0 +1,6 @@
+# Arquivos gerados no seu PC (nao precisam ir pro GitHub)
+open.mp-win-x86/Server/gamemodes/gtarp.amx
+open.mp-win-x86/Server/scriptfiles/*.db
+open.mp-win-x86/Server/scriptfiles/*.db-journal
+open.mp-win-x86/Server/log.txt
+open.mp-win-x86/Server/*.log
