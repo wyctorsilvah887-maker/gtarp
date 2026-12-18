@@ -1,0 +1,6 @@
+# Arquivos gerados pelo Godot no seu PC
+.godot/
+export/
+*.apk
+*.aab
+*.exe
